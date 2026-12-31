@@ -1,3 +1,5 @@
+![MyAnimeList Companion feed and anime details on two iPhones](docs/iphone-hero.png)
+
 # MyAnimeList Companion
 
 A lightweight Flutter companion app for MyAnimeList (MAL) that provides fast access to essential anime information through a clean, minimal interface. The app combines core MAL content with Firebase-powered community features for anime fans to interact and share.
